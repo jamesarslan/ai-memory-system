@@ -4,7 +4,7 @@
 
 Stores and searches memories that AI CLIs can use across sessions, by calling a shell command (examples: Claude Code, Codex, Cursor, Aider, OpenClaw).
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![Python 3.8+](https://img.shields.io/badge/Python-3.8+-blue.svg)](https://www.python.org/)
 [![Gemini API](https://img.shields.io/badge/API-Gemini-4285F4.svg)](https://ai.google.dev/)
 
@@ -539,7 +539,7 @@ PRs welcome! Areas for improvement:
 
 ## 📄 License
 
-MIT. See [LICENSE](LICENSE) for the full text.
+MITNC-1.0 (MIT + NO CLAUDE, source-available). See [LICENSE](LICENSE) for the full text.
 
 ---
 
